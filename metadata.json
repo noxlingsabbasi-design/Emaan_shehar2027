@@ -1,0 +1,6 @@
+{
+  "name": "New Year Surprise",
+  "description": "A magical 3D New Year 2027 friendship surprise world from Emaan for her best friend Shehar, featuring a floating fantasy island, hot air balloon adventure, memories gallery, friendship letter, star-catching mini game, heart drawing canvas, dance mode, and midnight countdown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
