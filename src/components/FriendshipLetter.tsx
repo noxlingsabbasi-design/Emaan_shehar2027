@@ -185,7 +185,7 @@ export function FriendshipLetter({ onClose, onOpenedChange }: FriendshipLetterPr
                 <div className="mt-8 flex flex-wrap items-end justify-between gap-4 border-t border-[#941F3F]/20 pt-5 animate-fade-in-up">
                   <div className="w-24 -rotate-3 rounded-[2px] bg-[#FFFDF8] p-1 pb-2.5 shadow-[0_10px_22px_rgba(74,14,36,0.28)] ring-1 ring-[#941F3F]/15">
                     <img
-                      src="/assets/aistudio/file_00000000b6fc9211b5999eb2538bd22b_414aeebb.png"
+                      src={`${import.meta.env.BASE_URL}assets/aistudio/file_00000000b6fc9211b5999eb2538bd22b_414aeebb.png`}
                       alt="Emaan and Shehar sunset keepsake"
                       className="aspect-square w-full object-cover object-top"
                     />

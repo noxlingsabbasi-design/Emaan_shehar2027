@@ -39,7 +39,11 @@ function readStoredMemoryUrls(): string[] {
     if (raw) {
       const parsed = JSON.parse(raw) as MemoryPhoto[];
       if (Array.isArray(parsed) && parsed.length > 0) {
-        return parsed.map((m) => m.imageUrl);
+        return parsed.map((m) =>
+          m.imageUrl.startsWith('/assets/')
+            ? `${import.meta.env.BASE_URL}${m.imageUrl.replace(/^\//, '')}`
+            : m.imageUrl,
+        );
       }
     }
   } catch {

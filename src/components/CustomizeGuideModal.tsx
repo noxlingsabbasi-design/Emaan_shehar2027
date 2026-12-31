@@ -65,7 +65,7 @@ export function CustomizeGuideModal({ open, onClose }: CustomizeGuideModalProps)
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
           <a
-            href="/emaan-shehar-2027-code.zip"
+            href={`${import.meta.env.BASE_URL}emaan-shehar-2027-code.zip`}
             download="emaan-shehar-2027-code.zip"
             className="inline-flex items-center gap-2 rounded-xl border border-[#F4C97A]/40 bg-[#1F153B] px-4 py-2.5 text-sm font-medium text-[#FFE3A8] hover:bg-[#2F1E57] cursor-pointer"
           >

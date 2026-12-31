@@ -34,7 +34,13 @@ export function MemoriesGallery({
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw) as MemoryPhoto[];
-        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          return parsed.map((m) =>
+            m.imageUrl.startsWith('/assets/')
+              ? { ...m, imageUrl: `${import.meta.env.BASE_URL}${m.imageUrl.replace(/^\//, '')}` }
+              : m,
+          );
+        }
       }
     } catch {
       // fall back to defaults

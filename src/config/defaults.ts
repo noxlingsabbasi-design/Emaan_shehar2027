@@ -54,10 +54,12 @@ export const LETTER_SIGN_OFF = {
   name: 'Emaan ♡',
 };
 
+const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+
 export const DEFAULT_MEMORIES: MemoryPhoto[] = [
   {
     id: 'mem-sunset-bench',
-    imageUrl: '/assets/aistudio/file_00000000b6fc9211b5999eb2538bd22b_414aeebb.png',
+    imageUrl: assetUrl('/assets/aistudio/file_00000000b6fc9211b5999eb2538bd22b_414aeebb.png'),
     caption: 'Sunset by the ocean, leaning right into home',
     dateLabel: 'Golden Dusk',
     note: 'A glowing streetlamp, blooming red roses, and the quiet kind of comfort that needs no words.',
@@ -66,7 +68,7 @@ export const DEFAULT_MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-cafe-selfie',
-    imageUrl: '/assets/aistudio/file_00000000778092119ddf3d41e0516f42_9afd71c9.png',
+    imageUrl: assetUrl('/assets/aistudio/file_00000000778092119ddf3d41e0516f42_9afd71c9.png'),
     caption: 'Candlelit café selfies & iced drinks with bows',
     dateLabel: 'Café Night',
     note: 'Neon hearts overhead, peace signs ready, and endless laughter across the table.',
@@ -75,7 +77,7 @@ export const DEFAULT_MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-you-and-me',
-    imageUrl: '/assets/aistudio/file_00000000f29c92088d2fb679eb398643_6301bb21.png',
+    imageUrl: assetUrl('/assets/aistudio/file_00000000f29c92088d2fb679eb398643_6301bb21.png'),
     caption: 'You & me — forever my favourite comfort person',
     dateLabel: 'Forever Duo',
     note: 'Velvet blankets, neon glows, and that warm hug that fixes even the longest days.',
@@ -84,7 +86,7 @@ export const DEFAULT_MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-roses-peace',
-    imageUrl: '/assets/aistudio/file_00000000e7a49208b6f71f2f6b98243f_f2173902.png',
+    imageUrl: assetUrl('/assets/aistudio/file_00000000e7a49208b6f71f2f6b98243f_f2173902.png'),
     caption: 'Red roses, sunglasses & cheeky peace signs',
     dateLabel: 'Rose Garden',
     note: 'Effortlessly cool meets endlessly sweet — the most iconic best-friend contrast.',
@@ -93,7 +95,7 @@ export const DEFAULT_MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-fairy-lights',
-    imageUrl: '/assets/aistudio/file_0000000071309211862c4111c954a753_277212a2.png',
+    imageUrl: assetUrl('/assets/aistudio/file_0000000071309211862c4111c954a753_277212a2.png'),
     caption: 'Fairy lights, Polaroid walls & best friends forever',
     dateLabel: 'Starry Room',
     note: 'Hanging snapshots of us, warm golden bulbs, and promises kept through every season.',
@@ -102,7 +104,7 @@ export const DEFAULT_MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-lamp-walk',
-    imageUrl: '/assets/aistudio/file_000000006e88921198382e164ce0c8c5_a20de0dc.png',
+    imageUrl: assetUrl('/assets/aistudio/file_000000006e88921198382e164ce0c8c5_a20de0dc.png'),
     caption: 'Arm in arm under the golden evening lamp',
     dateLabel: 'Evening Stroll',
     note: 'No matter where the path goes in 2027, we are walking it side by side.',
@@ -111,7 +113,7 @@ export const DEFAULT_MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-back-to-back',
-    imageUrl: '/assets/aistudio/file_00000000eaf89211af718f928759e6a4_099f8317.png',
+    imageUrl: assetUrl('/assets/aistudio/file_00000000eaf89211af718f928759e6a4_099f8317.png'),
     caption: 'Back-to-back with a bouquet of crimson roses',
     dateLabel: 'Crimson Bloom',
     note: 'Always having each other’s back, shining brightest in the same frame.',
@@ -120,7 +122,7 @@ export const DEFAULT_MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-teddy-velvet',
-    imageUrl: '/assets/aistudio/file_0000000036cc921188fbfddffe74904c_67892802.png',
+    imageUrl: assetUrl('/assets/aistudio/file_0000000036cc921188fbfddffe74904c_67892802.png'),
     caption: 'Velvet nights, teddy bear & best-friend stories',
     dateLabel: 'Cozy Chapter',
     note: 'Keeping our favourite Polaroids, little secrets, and late-night giggles forever.',
@@ -129,7 +131,7 @@ export const DEFAULT_MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-shehar-solo',
-    imageUrl: '/assets/aistudio/file_0000000081809211ae75e7bc280b75b5_64e85aaf.png',
+    imageUrl: assetUrl('/assets/aistudio/file_0000000081809211ae75e7bc280b75b5_64e85aaf.png'),
     caption: 'Shehar ♡ — silver jhumkas & effortless grace',
     dateLabel: 'Shehar Portrait',
     note: 'The kindest heart wrapped in dusty blue florals and timeless sparkle.',
@@ -138,7 +140,7 @@ export const DEFAULT_MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-emaan-solo',
-    imageUrl: '/assets/aistudio/file_00000000417892089c5e005958d9a977_faf77c36.png',
+    imageUrl: assetUrl('/assets/aistudio/file_00000000417892089c5e005958d9a977_faf77c36.png'),
     caption: 'Emaan ♡ — ocean breeze & classic sunglasses',
     dateLabel: 'Emaan Portrait',
     note: 'Quietly making sure every single year feels unforgettable for her best friend.',
